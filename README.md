@@ -1,4 +1,6 @@
-# gstack skills
+# gstack
+
+The agent skills I use every day, inspired by pstack, tstack and mattpocock
 
 - [full-send](skills/full-send/SKILL.md) — Turn a product requirement into code ready to merge.
 - [grill-me](skills/grill-me/SKILL.md) — Test a plan or design by asking one question at a time.
